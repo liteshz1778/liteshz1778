@@ -71,6 +71,6 @@
       <!-- Longest Streak -->
       <text x="400" y="85" class="stat">10</text>
       <text x="400" y="115" class="label">Longest Streak</text>
-      <text x="400" y="145" class="range">Apr 22, 2026 - May 1</text>
+      <text x="400" y="145" class="range">Apr 22, 2026 - May 1, 2026</text>
     </svg>
   
